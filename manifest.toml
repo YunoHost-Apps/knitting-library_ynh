@@ -6,7 +6,7 @@ id = "knitting-library"
 name = "Knitting Library"
 description.en = "Personal knitting pattern manager."
 
-version = "1.0.3~ynh1"
+version = "1.0.4~ynh1"
 
 maintainers = ["Thovi98"]
 
@@ -45,8 +45,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/ZeetLex/knitting-library/archive/refs/tags/1.0.3.tar.gz"
-    sha256 = "7aacd1760b4470875e91002a3eb1ac731152310069f06ff73cd25bcff220c52c"
+    url = "https://github.com/ZeetLex/knitting-library/archive/refs/tags/1.0.4.tar.gz"
+    sha256 = "09cc5b6e196088579462c9f57e4229795b777374eb246b4d59daf910633dfabd"
 
     autoupdate.strategy = "latest_github_release"
 
